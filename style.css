@@ -255,7 +255,7 @@ h2 {
 
 .memory-card {
     display: grid;
-    grid-template-columns: minmax(130px, 190px) 1fr;
+    grid-template-columns: minmax(100px, 190px) minmax(0, 1fr);
     align-items: center;
     gap: 22px;
     padding: 14px;
@@ -267,15 +267,17 @@ h2 {
 .memory-frame {
     position: relative;
     width: 100%;
-    height: 150px;
-    overflow: hidden;
+    height: auto;
     border-radius: 14px;
 }
 
 .photo-gallery img {
+    display: block;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
     border-radius: 14px;
     box-shadow: 0 8px 20px #9d5b7620;
 }
@@ -401,16 +403,15 @@ h2 {
     }
 
     .memory-card {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(90px, 40%) minmax(0, 1fr);
     }
 
     .memory-frame {
-        max-width: 300px;
         margin: 0 auto;
     }
 
     .memory-quote {
-        text-align: center;
+        text-align: left;
     }
 
     .screen {
